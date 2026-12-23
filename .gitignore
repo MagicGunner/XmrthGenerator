@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.js.txt
+*.log
+*.csv
+artifacts/
+*.zip
+*.exe
+*.pdb
+*.dll
